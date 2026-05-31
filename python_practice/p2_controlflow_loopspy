@@ -1,0 +1,75 @@
+#print a multiplication table
+num = int(input("enter your value for multiplication"))
+for i in range(11):
+    multiply = num*i
+    print(f"{num} x {i} = {multiply}")
+#find the factorial 
+if num==1:
+    print(f"factorial value is 1")
+else:
+    for i in range(num+1):
+        factorial = num*(num*i)
+    print(f"the factorial value is {factorial}")
+#reverse a string
+text = "hello"
+print(text[::-1])
+#reverse a number
+n = 121
+rev = 0
+original = 121
+while n> 0:
+    digit = n%10 
+    rev = rev*10+digit
+    n = n//10#
+print(rev) 
+#checking the palindrome or not   
+if original ==rev :
+    print("it's a palidrome")
+else: 
+    print("it's not palindrome")
+#fibannoci series
+def fibonnaci(n):
+    n = int(input("enter the value of n"))
+    series =[]
+    a,b = 0,1
+    for i in range(n+1):
+        series.append(a)
+        a,b = b,a+b
+    return series
+print(fibonnaci(n))
+#counting the number in the value 
+number = 12
+count = len(str(abs(number)))
+print(count)
+#count in the string 
+string = "hello"
+counts = len(string)
+print(counts)
+#find the sum of digits 
+d = 15
+sum = 0
+for i in range(d+1):
+    sum += i
+print(sum)
+#check if it's prime 
+prime = int(input("enter the value"))
+if prime <=1:
+    print( False)
+else:
+    for i in range(2,int(prime**0.5)+1):
+        if(n%i==0):
+            is_prime = False
+            print(False)
+            break
+        else:
+            print(True)
+#right triange
+right = 5
+stars = 0
+for i in range (right+1):
+    print("*"*i)
+print("---------------")
+#inverted triangle
+for i in range(right,0,-1):
+    print("*"*i)
+print("---------------")
